@@ -1,0 +1,25 @@
+# Episódio 6 — 2023 × 2026. v5 (18/12/2026). Uma fala por linha: <arquivo> | <texto>.
+01_abertura | Dois mil e vinte e três e dois mil e vinte e seis, lado a lado.
+02_orcamento | O orçamento inicial passou de oitenta e um milhões para cento e dezessete vírgula seis milhões de reais. Quarenta e cinco por cento a mais.
+02b_orcamento_anos | Ano a ano, o orçamento fechou sempre acima do valor inicial: de noventa e seis vírgula sete milhões em dois mil e vinte e três para cento e trinta e um vírgula seis milhões em dois mil e vinte e seis.
+03_loa | E a lei orçamentária de dois mil e vinte e sete prevê cento e sessenta e cinco vírgula seis milhões. Mais que o dobro de dois mil e vinte e três.
+# v5 (substituída na v6 pelos dados da Gestão de Pessoas): 04_efetivos | O vencimento inicial dos servidores efetivos subiu trinta e oito vírgula dois por cento. No nível superior, de seis mil e doze para oito mil trezentos e oito reais.
+04_efetivos | Para os servidores efetivos, o vencimento inicial subiu quarenta e seis vírgula dezenove por cento desde janeiro de dois mil e vinte e três, em todos os níveis. No nível superior, de cinco mil seiscentos e oitenta e três para oito mil trezentos e oito reais.
+04b_efetivos_acrescimo | Por mês, são dois mil seiscentos e vinte e cinco reais a mais no nível superior, mil quatrocentos e quarenta e quatro no médio e setecentos e setenta e nove no fundamental.
+# v5 (substituída na v6 pelos dados da Gestão de Pessoas): 05_comissionados | Nos cargos em comissão, a remuneração cresceu vinte vírgula nove por cento, e o número de cargos passou de duzentos e oitenta e quatro para trezentos e trinta e sete.
+05_comissionados | Nos cargos em comissão, o vencimento cresceu vinte e sete vírgula noventa e dois por cento, do primeiro ao último nível, e o número de cargos passou de duzentos e oitenta e quatro para trezentos e trinta e sete.
+05a_dca_acrescimo | No cargo mais alto, são cinco mil trezentos e trinta e oito reais a mais por mês. No cargo de entrada, seiscentos e setenta reais.
+05b_aux_servidores | E o auxílio-alimentação dos servidores passou de mil duzentos e cinquenta para mil oitocentos e vinte e sete reais por mês: quarenta e seis por cento a mais.
+05c_aux_reajuste | Só em dois mil e vinte e seis, a revisão de cinco por cento levou o auxílio de mil setecentos e quarenta para mil oitocentos e vinte e sete reais.
+06_membros | O subsídio dos membros subiu onze vírgula três por cento, em todas as categorias.
+07_defensores | Os defensores em atividade passaram de quarenta e sete para cinquenta e sete. Dez a mais.
+07b_aux_membros | Para os membros, o auxílio-alimentação passou de mil novecentos e cinquenta e sete para dois mil duzentos e sessenta e cinco reais por mês, uma alta de quinze vírgula setenta e seis por cento.
+07c_parcelas_membros | Na média de quem recebeu cada parcela, as maiores altas desde dois mil e vinte e três foram nas substituições e nas férias: cinquenta e três e quarenta e sete por cento. E, desde dois mil e vinte e cinco, passaram a ser pagos o adicional por tempo de serviço e a parcela de acervo.
+08_beneficios | O auxílio-alimentação cresceu cinquenta e sete por cento, a assistência à saúde quase dobrou e o investimento em estágio dobrou.
+08b_leis | Nas leis, foram quatro revisões gerais, uma a cada ano, duas leis que reestruturaram cargos e carreiras e uma lei complementar que ampliou o quadro de defensores.
+08c_revisoes_acumuladas | Somadas, as quatro revisões gerais da gestão chegam a vinte e um vírgula oito por cento de reajuste acumulado.
+09_obras | Em quatro anos: sete leis sancionadas e quatro prédios inaugurados.
+10_atend_cresce | Os atendimentos cresceram oitenta e oito por cento: de cento e vinte e três mil em dois mil e vinte e dois para duzentos e trinta e um mil em dois mil e vinte e cinco.
+11_atend_total | De dois mil e vinte e dois a dois mil e vinte e cinco, foram mais de setecentos e vinte e oito mil atendimentos.
+12_encerramento | Uma Defensoria maior, mais estruturada e mais perto de quem precisa.
+13_assinatura | Defensoria Pública do Estado de Roraima. Onde há Defensoria, há justiça e cidadania.

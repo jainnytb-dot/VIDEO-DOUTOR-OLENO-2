@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Gestão Oleno · Condege · atuação nacional</title>
+<link rel="stylesheet" href="../../motor/base.css">
+<link rel="stylesheet" href="../oleno6-serie/serie.css">
+<style>
+.fade-r{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 22%);mask-image:linear-gradient(270deg,transparent 0,#000 22%)}
+.pol{border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.45);border:6px solid var(--papel)}
+.docc{position:absolute;top:0;width:196px;height:236px;padding:22px 20px;background:var(--papel);color:var(--tinta);border-radius:8px;box-shadow:0 22px 50px rgba(0,0,0,.4);transform-origin:50% 100%}
+.docc i{display:block;height:9px;border-radius:5px;background:rgba(16,38,28,.16);margin-bottom:13px}
+.docc b{position:absolute;left:20px;right:10px;bottom:20px;font-size:31px;line-height:1.12;font-weight:700}
+.docc u{display:block;width:46px;height:46px;border-radius:50%;border:5px solid var(--acentoEsc);margin-bottom:18px}
+.lug{display:flex;align-items:center;gap:22px;font-family:var(--disp);font-size:56px;line-height:1.25}
+.lug:before{content:"";width:22px;height:22px;border-radius:50%;background:var(--acento);flex:none}
+.row{position:relative}
+.cardf{position:absolute;width:400px;height:590px;border-radius:14px;overflow:hidden;background:rgba(6,40,28,.62);border:2px solid rgba(246,196,69,.55);transform-origin:50% 100%}
+</style>
+<link rel="stylesheet" href="../oleno6-serie/v5.css">
+</head>
+<body><div id="stage"></div>
+<div style="position:absolute;width:1px;height:1px;overflow:hidden;opacity:0"><img src="fotos/condege_conv.jpg"><img src="fotos/condege_fim.jpg"><img src="fotos/condege_reuniao_br.jpg"><img src="fotos/condege_rr_a.jpg"><img src="fotos/condege_rr_b.jpg"><img src="fotos/meu_pai.jpg"></div>
+<svg id="regua" viewBox="0 0 1920 1080"></svg>
+<script src="dados.js"></script>
+<script src="../../motor/seek.js"></script>
+<script src="../oleno6-serie/v5.js"></script>
+<script src="../oleno6-serie/serie.js"></script>
+<script>
+vinheta('Condege · atuação nacional');
+// foto num retângulo qualquer; devolve o elemento
+const foto=(sc,img,x,y,w,h,pos='50% 50%',cls='')=>{H(sc,`<div class="foto ${cls}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;background-image:url(fotos/${img}.jpg);background-position:${pos}"></div>`);const r=$$(sc,'.foto');return r[r.length-1]};
+// troca de foto: a nova entra por cima, da direita para a esquerda
+const troca=(el,lt,t0)=>{el.style.clipPath=`inset(0 0 0 ${(1-E.ioe(P(lt,t0,.7)))*100}%)`};
+// número que conta e só aparece quando começa
+function cnt(el,lt,t0,t1,v,pre=''){V(el,lt>=t0);el.textContent=pre+fmt(v*E.o4(P(lt,t0,Math.max(.2,t1-t0))))}
+const mola=(el,lt,t0,dy=260)=>{const p=spr(lt-t0,11,.55);V(el,lt>=t0);T(el,`translateY(${(1-p)*dy}px) scale(${L(.9,1,C(p))})`)};
+
+// v6: todas as cenas do Condege juntas (vieram de 2023, 2024, 2025 e da parte final)
+v5cena('01_eleicao',{k:'Maio de 2023 · atuação nacional',t:['Presidente','do <em>Condege</em>'],fs:96,tw:['presidente','condege'],w:700,
+  d:'Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'conselho',clip:['c_posse',46,'eleito',.45],cx:860,cy:330,cwid:960,chei:421});
+v5cena('02_convenio',{lay:'cards',fotos:[['condege_conv','50% 0%']],cw:560,chh:760,k:'Abril de 2024 · Condege',t:['Convênio com','o <em>Condege</em>'],tw:['convenio','condege'],w:820,
+  num:{v:50,pre:'R$ ',suf:' mil',l:'por ano para manter o conselho',w0:'cinquenta',w1:'ano',fs:130}});
+v5cena('03_reuniao',{lay:'cards',fotos:[['condege_rr_a','50% 40%'],['condege_rr_b','50% 45%','defensores']],k:'Maio de 2024 · Boa Vista',t:['O Condege','em <em>Roraima</em>'],tw:['condege','roraima'],w:820,
+  d:'Defensoras e defensores públicos-gerais de todo o país',dw:'defensores'});
+v5cena('04_plano_nacional',{k:'Com o Ministério da Justiça',t:['Defensoria em','<em>Todos os Cantos</em>'],fs:84,tw:['defensoria','cantos'],w:700,
+  d:'Plano Nacional para levar a Defensoria a lugares sem atendimento',dw:'levar',clip:['c_plano',180,'plano',1],cx:860,cy:330,cwid:960,chei:421});
+v5cena('05_rio_grande',{k:'2024 · enchentes',t:['Rio Grande','<em>do Sul</em>'],fs:96,tw:['rio','sul'],w:700,
+  d:'O Condege une as Defensorias do país numa ação nacional de apoio',dw:'uniu',clip:['c_rs',90,'enchentes',.8],cx:860,cy:330,cwid:960,chei:404});
+v5cena('06_reeleicao',{selo:[1150,-160,1050,.28],k:'Atuação nacional',t:['Reeleito','para a presidência do <em>Condege</em>'],fs:90,tw:['reeleito','presidencia'],w:1500,
+  num:{v:2,suf:'º mandato',l:'2024–2025',w0:'reeleito',w1:'condege',fs:170}});
+v5cena('07_sede',{k:'Junho de 2025 · Brasília',t:['Sede','<em>definitiva</em>'],fs:120,tw:['sede','definitiva'],w:700,d:'do Condege, o conselho nacional das Defensorias',dw:'condege',
+  clip:['c_predio',74,'condege',.75],cx:760,cy:300,cwid:1060,chei:456});
+v5oleno('07b_oleno_sede',{clip:['c_sede',335],k:'Doutor Oleno · Condege',fs:40,dur:11,lt:[0,1.98,2.96,4.76,7.0,8.7,10.3],
+  frase:['“E agora, um marco','muito esperado:','a entrega da sede própria','do Condege em Brasília,','símbolo da força institucional','da Defensoria Pública','nacional.”']});
+v5cena('08_cem_milhoes',{k:'2025 · Defensoria em Todos os Cantos',t:['Mais de','<em>R$ 100 milhões</em>'],fs:96,tw:['mais','milhoes'],w:700,d:'para ampliar o acesso à justiça',dw:'ampliar',
+  clip:['c_cem',135,'defensoria',1],cx:860,cy:330,cwid:960,chei:421});
+// 09 · Condege: o que mudou no conselho (era 10c da parte comparativa)
+(()=>{const f='09_conselho',sc=S[f];selo(sc,1150,-140,1000,.26);
+  const tit=titulo(sc,130,130,1200,'Condege · dois mandatos',['O que mudou no <em>conselho</em>'],80);
+  const IT=[['Estatuto atualizado','estatuto'],['CNPJ regularizado','cnpj'],['Conta bancária própria','conta'],['Financiamento compartilhado','financiamento']];
+  H(sc,IT.map(([n],i)=>`<div class="abs tile it${i}" style="left:${130+i*415}px;top:400px;width:385px;height:380px">
+     <div class="num" style="font-size:96px;color:var(--ouro);line-height:1">${i+1}</div>
+     <div style="height:3px;width:56px;background:var(--acento);margin-top:26px"></div>
+     <div class="t" style="font-size:44px;margin-top:22px">${n}</div></div>`).join('')+`<div class="abs cap fin" style="left:130px;top:830px">entre as Defensorias de todo o país</div>
+   <img class="abs lg" src="img/logo-condege-branco.png" style="left:1400px;top:150px;width:390px">`);
+  const its=IT.map((_,i)=>$(sc,'.it'+i)),fin=$(sc,'.fin'),lg=$(sc,'.lg');
+  F[f]=lt=>{entrada(sc,lt,'cima');titUpd(tit,lt);O(lg,E.o3(P(lt,.2,.6)));
+    IT.forEach(([,w],i)=>{const t0=qf(f,w)-.3,p=spr(lt-t0,11,.55);V(its[i],lt>=t0);T(its[i],`translateY(${(1-p)*260}px) scale(${L(.9,1,C(p))})`)});
+    O(fin,E.o3(P(lt,qf(f,'entre')-.2,.5)))};})();
+v5cena('10_relacoes',{lay:'cards',fotos:[['condege_reuniao_br','50% 40%']],k:'Condege · atuação nacional',t:['Relações','<em>estreitadas</em>'],fs:104,tw:['relacoes','estreitou'],w:820,
+  chips:[['ANADEP','anadep'],['DPU','dpu'],['AIDEF','aidef']],d:'no Brasil e fora dele',dw:'brasil'});
+v5cena('11_meu_pai_nacional',{fotos:[['meu_pai','50% 40%']],k:'Condege · Meu Pai Tem Nome',t:['Projeto','<em>permanente</em>'],fs:110,tw:['projeto','permanente'],
+  d:'em todas as Defensorias do país',dw:'todas',num:{v:14000,l:'atendimentos em 2023 e 2024',w0:'catorze',w1:'atendimentos',fs:130}});
+v5cena('12_politicas',{k:'Condege · políticas nacionais',t:['Comunicação','e <em>consenso</em>'],fs:100,tw:['comunicacao','consensual'],w:700,
+  chips:[['Política Nacional de Comunicação','comunicacao'],['Solução consensual de conflitos','consensual']],
+  clip:['c_comunicacao',90,'politicas',.8],cx:860,cy:300,cwid:960,chei:421});
+v5cena('13_fim',{lay:'cards',fotos:[['condege_fim','50% 40%']],k:'Fim de 2025 · atuação nacional',t:['Dois mandatos','à frente do <em>Condege</em>'],fs:90,tw:['dois','condege'],w:820,
+  d:'2023 a 2025 na presidência do Conselho Nacional das Defensoras e Defensores Públicos-Gerais',dw:'mandatos'});
+v5oleno('14_oleno_honra',{clip:['c_honra',244],k:'Doutor Oleno · Condege',fs:36,dur:8.1,lt:[0,1.88,3.86,5.32,7.1],
+  frase:['“Foi uma honra presidir','o Condege ao lado de tantas','defensoras e defensores','públicos extremamente','dedicados.”']});
+iniciar(null);
+</script></body></html>

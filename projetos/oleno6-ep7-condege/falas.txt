@@ -1,0 +1,17 @@
+# Parte do Condege (v6, 20/12/2026): todas as falas do Condege, em ordem, antes dos comparativos.
+# Texto novo, a gravar: 01_eleicao, 02_convenio, 03_reuniao, 07_sede, 09_conselho (antes começavam com "Também em maio", "Ainda em junho" etc.).
+01_eleicao | Em maio de dois mil e vinte e três, o Doutor Oleno foi eleito presidente do Conselho Nacional das Defensoras e Defensores Públicos-Gerais, o Condege.
+02_convenio | Em abril de dois mil e vinte e quatro, a Defensoria firmou convênio com o Condege e passou a contribuir com cinquenta mil reais por ano para manter o conselho.
+03_reuniao | Em maio, Roraima recebeu a reunião do Condege, com defensores públicos-gerais de todo o país.
+04_plano_nacional | E, com o Ministério da Justiça, o Condege lançou o Plano Nacional Defensoria em Todos os Cantos, para levar a Defensoria a lugares sem atendimento.
+05_rio_grande | E, quando o Rio Grande do Sul enfrentou as enchentes, o Condege uniu as Defensorias do país numa ação nacional de apoio.
+06_reeleicao | E o Doutor Oleno foi reeleito para a presidência do Condege.
+07_sede | Em junho de dois mil e vinte e cinco, o Condege inaugurou a sua sede definitiva, em Brasília.
+07b_oleno_sede | [trecho do vídeo do Condege, voz do Dr. Oleno, 305.4:316.55 s]
+08_cem_milhoes | E o Defensoria em Todos os Cantos anunciou mais de cem milhões de reais para ampliar o acesso à justiça.
+09_conselho | Nos dois mandatos à frente do Condege, o conselho atualizou o estatuto, regularizou o CNPJ, abriu conta própria e passou a ter financiamento compartilhado entre as Defensorias.
+10_relacoes | E estreitou as relações com a ANADEP, a DPU e a AIDEF, no Brasil e fora dele.
+11_meu_pai_nacional | E o Meu Pai Tem Nome virou projeto permanente em todas as Defensorias do país, com catorze mil atendimentos em dois mil e vinte e três e dois mil e vinte e quatro.
+12_politicas | E criou políticas nacionais de comunicação e de solução consensual de conflitos.
+13_fim | No fim de dois mil e vinte e cinco, o Doutor Oleno encerrou os dois mandatos à frente do Condege.
+14_oleno_honra | [trecho do vídeo do Condege, voz do Dr. Oleno, 316.6:324.7 s]

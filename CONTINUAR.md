@@ -159,3 +159,10 @@ A lista de ajustes veio de uma revisão feita sobre a **versão 1** (o "minuto 9
 - Ep. 1: trocar a foto do Caminho da Escola (mostra "2ª edição" em nov/2023).
 - Itens da pauta que estavam a decidir (ANADEP/DPU/AIDEF, R$ 180 mil do Rumo Certo, R$ 1,62 mi do Liberdade, R$ 83,5 mil do Prêmio, site novo): entraram na versão 2.
 - Os vídeos prontos (entregas/*.mp4) não vão no zip; refazem-se com os comandos acima.
+
+## Versão 6 (20/12/2026): pastas `projetos/oleno6-*`
+Pedido: trocar a música ("essa tá cansativa"), efeitos sonoros suaves, tirar Defensoria Solidária, Papai Noel dos Correios e Corrida,
+e no Mutirão Previdenciário dizer "em parceria com a Defensoria Pública da União, Receita Federal e INSS". Detalhes e comandos em
+`projetos/oleno6-serie/LEIA_v6.md`. Depois, "colocar tudo que fala do CONDEGE em uma seção mais ao final do vídeo mas antes dos gráficos comparativos": parte nova `oleno6-ep7-condege`. Depois, a ordem final virou Condege → Itinerante → comparativo 2023 × 2026 (o filme termina no comparativo; encerramento e assinatura foram para o fim do comparativo). Depois, a fala do aplicativo (2026) virou três cenas (20b, 20c, 20d), hoje com silêncio provisório. Depois, o comparativo ganhou gráficos de servidores e membros (PDFs da Gestão de Pessoas) e o SSO entrou depois do Tucuna. Depois, o comparativo ficou mais longo (cinco cenas a mais e `--respiro 2.0`). **Falta gravar** vinte e uma falas (`node projetos/oleno6-serie/gravar_v6.mjs`; lista no próprio script) (a sessão em nuvem não alcança o ElevenLabs)
+e renderizar o filme. Som: primeiro pediram música nova (`suave`), depois "tirar fundo musical e deixar somente efeitos sonoros": o padrão da v6 é `efeitos` (sem música). Amostras em `entregas/amostras_v6/`. Os `cenas_v5.js` dos episódios da v6 não acompanham as mudanças (o que vale é o `film.html`). Ainda cita os Correios:
+a fala de parceiros da Itinerante (`oleno6-ep5-itinerante/04_parcerias`).
